@@ -1,0 +1,20 @@
+{
+  "num_images": 4611,
+  "train_size": 3227,
+  "val_size": 692,
+  "test_size": 692,
+  "accuracy": 0.9509,
+  "precision": 0.9521,
+  "recall": 0.9401,
+  "f1_score": 0.946,
+  "confusion_matrix": [
+    [
+      360,
+      15
+    ],
+    [
+      19,
+      298
+    ]
+  ]
+}

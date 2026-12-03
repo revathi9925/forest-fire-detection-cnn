@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# dataset is large: download it yourself (see README)
+data/*
+!data/README.md
